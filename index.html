@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123f35">
+  <meta name="description" content="Temukan agenda kampus, pilih kegiatan sesuai minat, dan sampaikan ketertarikanmu.">
+  <title>Kalender Kegiatan Mahasiswa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#beranda" aria-label="Kembali ke beranda Kalender Kegiatan Mahasiswa">
+        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+        <span class="brand-copy"><strong>RuangKampus</strong><small>UNIT KEGIATAN MAHASISWA</small></span>
+      </a>
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#kegiatan">Kegiatan</a>
+        <a href="#jadwal">Jadwal</a>
+        <a href="#minat">Sampaikan minat</a>
+      </nav>
+      <a class="header-cta" href="#kegiatan">Jelajahi agenda <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="beranda">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-dot"></span> AGENDA & AKTIVITAS KAMPUS</p>
+          <h1>Kalender Kegiatan <span>Mahasiswa.</span></h1>
+          <p class="hero-lead">Cari kegiatan kampus yang sesuai dengan minatmu.</p>
+          <p class="hero-description">Temukan ruang untuk belajar hal baru, membangun relasi, dan memberi dampak positif bersama komunitas kampus.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#kegiatan">Temukan kegiatan <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#jadwal">Lihat jadwal kegiatan</a>
+          </div>
+          <div class="hero-meta"><span class="avatar-stack" aria-hidden="true"><i>R</i><i>A</i><i>M</i></span><span><strong>Terbuka untuk mahasiswa</strong><small>Temukan pengalaman di luar kelas</small></span></div>
+        </div>
+        <div class="hero-art" aria-label="Ilustrasi kalender dan kegiatan kampus" role="img">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="art-sun"></div>
+          <div class="calendar-illustration">
+            <div class="calendar-top"><span></span><span></span><span></span></div>
+            <div class="calendar-heading"><small>AGENDA KAMPUS</small><strong>November <b>2026</b></strong></div>
+            <div class="calendar-week"><span>S</span><span>S</span><span>R</span><span>K</span><span>J</span><span>S</span><span>M</span></div>
+            <div class="calendar-days"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i><i>8</i><i>9</i><i class="active">10</i><i>11</i><i>12</i><i>13</i><i>14</i><i>15</i><i>16</i><i>17</i><i>18</i><i>19</i><i>20</i><i>21</i></div>
+            <div class="calendar-bottom"><span class="mini-dot"></span><span>3 kegiatan pilihan</span></div>
+          </div>
+          <div class="floating-note note-top"><span class="note-icon">✦</span><span><strong>Jelajahi minatmu</strong><small>Mulai dari satu langkah</small></span></div>
+          <div class="floating-note note-bottom"><span class="note-icon note-icon-orange">↗</span><span><strong>Aktif & terhubung</strong><small>Belajar bersama komunitas</small></span></div>
+          <span class="art-spark spark-one">✳</span><span class="art-spark spark-two">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section events-section" id="kegiatan">
+      <div class="container">
+        <div class="section-heading">
+          <div><p class="eyebrow">PILIH PENGALAMANMU</p><h2>Temukan kegiatan <span>pilihan.</span></h2><p class="section-intro">Tiga kesempatan untuk mengembangkan diri, menambah wawasan, dan berkontribusi.</p></div>
+          <span class="section-counter"><strong id="result-count">3</strong><small>kegiatan tersedia</small></span>
+        </div>
+        <div class="filter-panel">
+          <label class="search-box" for="search-input"><img src="assets/icons/search.svg" alt="" width="19" height="19"><input id="search-input" type="search" placeholder="Cari nama kegiatan atau lokasi..." autocomplete="off"><kbd>⌕</kbd></label>
+          <div class="filter-group" role="group" aria-label="Filter kategori">
+            <button class="filter-chip is-active" type="button" data-category="Semua" aria-pressed="true">Semua</button>
+            <button class="filter-chip" type="button" data-category="Pengembangan diri" aria-pressed="false">Pengembangan diri</button>
+            <button class="filter-chip" type="button" data-category="Akademik" aria-pressed="false">Akademik</button>
+            <button class="filter-chip" type="button" data-category="Sosial" aria-pressed="false">Sosial</button>
+          </div>
+        </div>
+        <div class="event-grid" id="event-grid" aria-live="polite">
+          <article class="event-card" data-event="career">
+            <div class="event-visual visual-career"><span class="visual-label">PENGEMBANGAN DIRI</span><div class="visual-graphic career-graphic"><span class="graphic-ring"></span><span class="graphic-person">✦</span><span class="graphic-card">CAREER<br>READY</span></div><span class="visual-index">01 / 03</span></div>
+            <div class="event-content"><div class="event-category category-green">Pengembangan diri</div><h3>Seminar karier</h3><p>Dapatkan wawasan karier dan persiapan memasuki dunia kerja.</p><div class="event-details"><span><img src="assets/icons/clock.svg" alt="" width="16" height="16">09.00</span><span><img src="assets/icons/map-pin.svg" alt="" width="16" height="16">Aula FTTK</span></div><button class="event-link" data-interest="career" type="button">Saya tertarik <span>↗</span></button></div>
+          </article>
+          <article class="event-card" data-event="portfolio">
+            <div class="event-visual visual-academic"><span class="visual-label">AKADEMIK</span><div class="visual-graphic portfolio-graphic"><div class="portfolio-sheet sheet-one"></div><div class="portfolio-sheet sheet-two"></div><div class="portfolio-sheet sheet-three"><span>PORT<br>FOLIO</span></div><span class="portfolio-star">✳</span></div><span class="visual-index">02 / 03</span></div>
+            <div class="event-content"><div class="event-category category-blue">Akademik</div><h3>Workshop portofolio</h3><p>Susun karya dan portofolio melalui kegiatan praktik.</p><div class="event-details"><span><img src="assets/icons/clock.svg" alt="" width="16" height="16">13.00</span><span><img src="assets/icons/map-pin.svg" alt="" width="16" height="16">Lab Komputer</span></div><button class="event-link" data-interest="portfolio" type="button">Saya tertarik <span>↗</span></button></div>
+          </article>
+          <article class="event-card" data-event="coast">
+            <div class="event-visual visual-social"><span class="visual-label">SOSIAL</span><div class="visual-graphic coast-graphic"><span class="coast-sun"></span><span class="coast-wave wave-a"></span><span class="coast-wave wave-b"></span><span class="coast-leaf">✳</span></div><span class="visual-index">03 / 03</span></div>
+            <div class="event-content"><div class="event-category category-orange">Sosial</div><h3>Aksi bersih pesisir</h3><p>Ikut menjaga kebersihan lingkungan pesisir.</p><div class="event-details"><span><img src="assets/icons/clock.svg" alt="" width="16" height="16">08.00</span><span><img src="assets/icons/map-pin.svg" alt="" width="16" height="16">Titik kumpul kampus</span></div><button class="event-link" data-interest="coast" type="button">Saya tertarik <span>↗</span></button></div>
+          </article>
+        </div>
+        <div class="empty-state" id="empty-state" hidden><span>⌕</span><strong>Kegiatan belum ditemukan</strong><p>Coba kata kunci atau kategori yang berbeda.</p><button type="button" id="reset-filter" class="text-link">Hapus pencarian dan filter</button></div>
+      </div>
+    </section>
+
+    <section class="section schedule-section" id="jadwal">
+      <div class="container schedule-layout">
+        <div class="schedule-intro"><p class="eyebrow">CATAT WAKTUNYA</p><h2>Jadwal kegiatan <span>terdekat.</span></h2><p>Rencanakan waktumu dan datang ke lokasi kegiatan sesuai agenda.</p><div class="schedule-note"><span class="note-clock">◷</span><span><strong>Datang tepat waktu</strong><small>Periksa kembali informasi lokasi sebelum berangkat.</small></span></div></div>
+        <div class="schedule-card"><div class="schedule-card-head"><div><strong>Ringkasan agenda</strong><small>Informasi waktu dan lokasi kegiatan</small></div><span class="live-dot">AGENDA</span></div><div class="table-wrap"><table><thead><tr><th scope="col">KEGIATAN</th><th scope="col">WAKTU</th><th scope="col">LOKASI</th></tr></thead><tbody id="schedule-body"><tr data-schedule="career"><td><span class="table-dot dot-green"></span>Seminar karier</td><td>09.00</td><td>Aula FTTK</td></tr><tr data-schedule="portfolio"><td><span class="table-dot dot-blue"></span>Workshop portofolio</td><td>13.00</td><td>Lab Komputer</td></tr><tr data-schedule="coast"><td><span class="table-dot dot-orange"></span>Aksi bersih pesisir</td><td>08.00</td><td>Titik kumpul kampus</td></tr></tbody></table></div><p class="table-footnote">* Jadwal ditampilkan mengikuti filter kegiatan yang dipilih.</p></div>
+      </div>
+    </section>
+
+    <section class="section interest-section" id="minat">
+      <div class="container interest-layout">
+        <div class="interest-copy"><p class="eyebrow">LANGKAH SELANJUTNYA</p><h2>Tertarik untuk <span>bergabung?</span></h2><p>Sampaikan minat atau pertanyaanmu melalui formulir. Tim kemahasiswaan akan menggunakan informasi ini untuk menindaklanjuti ketertarikanmu.</p><div class="contact-points"><span><b>01</b> Isi data dengan benar</span><span><b>02</b> Pilih topik yang sesuai</span><span><b>03</b> Kirim minatmu</span></div></div>
+        <form class="interest-form" id="interest-form" novalidate>
+          <div class="form-heading"><div><span class="form-step">FORMULIR MINAT</span><h3>Sampaikan minatmu</h3></div><span class="form-required">* Wajib diisi</span></div>
+          <div class="form-row"><div class="form-field"><label for="name">Nama lengkap <em>*</em></label><input id="name" name="name" type="text" placeholder="Masukkan nama lengkap" autocomplete="name" required minlength="3"><small class="field-error" id="name-error"></small></div><div class="form-field"><label for="email">Alamat email <em>*</em></label><input id="email" name="email" type="email" placeholder="nama@email.com" autocomplete="email" required><small class="field-error" id="email-error"></small></div></div>
+          <div class="form-field"><label for="topic">Topik <em>*</em></label><div class="select-wrap"><select id="topic" name="topic" required><option value="">Pilih topik yang ingin disampaikan</option><option value="pendaftaran">Pendaftaran kegiatan</option><option value="kolaborasi">Kolaborasi</option><option value="jadwal">Informasi jadwal</option></select><span aria-hidden="true">⌄</span></div><small class="field-error" id="topic-error"></small></div>
+          <div class="form-field"><label for="message">Pesan <em>*</em></label><textarea id="message" name="message" rows="4" placeholder="Ceritakan kegiatan yang kamu minati atau pertanyaanmu..." required minlength="10"></textarea><div class="field-helper"><small class="field-error" id="message-error"></small><small id="message-count">0/500</small></div></div>
+          <label class="consent"><input type="checkbox" id="consent" required><span>Saya menyetujui informasi ini digunakan untuk keperluan tindak lanjut kegiatan.</span></label><small class="field-error" id="consent-error"></small>
+          <button class="button button-primary submit-button" type="submit">Kirim minat <span aria-hidden="true">→</span></button>
+          <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          <p class="privacy-note"><span>◈</span> Data hanya digunakan untuk tindak lanjut kegiatan kampus.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="container footer-inner"><a class="brand footer-brand" href="#beranda"><span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span><span class="brand-copy"><strong>RuangKampus</strong><small>UNIT KEGIATAN MAHASISWA</small></span></a><p>Temukan minat. Bangun pengalaman. Beri dampak.</p><span>© 2026 RuangKampus</span></div></footer>
+</body>
+</html>
